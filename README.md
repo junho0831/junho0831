@@ -1,156 +1,114 @@
 # 박준호 (Junho Park)
-### Data & Batch Backend Engineer
+### Data / Batch Backend Engineer
 
-[![Hits](https://hits.sh/github.com/junho0831/junho0831.svg?style=flat-square&label=Views&color=555555&logo=github)](https://github.com/junho0831/junho0831)
+Java/Spring Boot 백엔드와 Python/Airflow 데이터 파이프라인을 개발합니다. 데이터 수집·적재부터 검색, 인증, 장애 재처리까지 운영 흐름을 연결하고, 데이터 정합성과 복구 가능성을 개선해 왔습니다.
 
-Java/Spring Boot 백엔드 엔지니어링 기반으로 Python/Airflow 대용량 배치 파이프라인, PostgreSQL 청크 파티션 적재, 고동시성 분산 락(Redis Lua Script) 및 장애 복구 자동화 시스템을 구축해 왔습니다.  
-데이터 생성부터 장애 복구까지 이어지는 전 과정을 구조화하며, 운영 안정성과 데이터 무결성을 시스템으로 보장합니다.
-
-- **현재 직무**: 엔셀 백엔드 개발자 (Data/Batch Backend)
+- **현재**: 엔셀 프로 · 백엔드 개발자 (`2025.01 ~ 현재`)
+- **관심 분야**: 데이터·배치 파이프라인, 백엔드 API, 실시간 상태 정합성
 - **기술 블로그**: [so-dak.com](https://so-dak.com)
-- **대표 서비스**: [voice-link.co.kr](https://voice-link.co.kr)
 - **이메일**: junho6667@gmail.com
-- **GitHub**: [github.com/junho0831](https://github.com/junho0831)
 
----
+## 주요 성과
 
-## 주요 엔지니어링 성과 (Key Achievements)
-
-- **대용량 데이터 파이프라인 최적화 (Prism)**
-  - 약 1,973만 건 처리 시간 **30.6% 단축** (`4,175초 → 2,896초`)
-  - PostgreSQL Range Partition 청크 COPY 스트리밍 및 파이프라인 오버랩(Pipelining) 실행
-  - DB Commit 후 원본 삭제 순서 고정 및 `source_file` Unique Constraint로 **중복 적재 및 데이터 유실 원천 차단**
-
-- **운영 장애 분석 및 복구 체계화 (SMIP)**
-  - 장애 분석 리드타임 **70% 단축** (`40분 → 12분`), 동일 오류 재발률 **30% 감소**
-  - 공통 예외 처리 계층(Global Exception Handler) 표준화 및 운영 장애 케이스 JUnit5/Mockito 회귀 테스트 코드화
-
-- **CI/CD 배포 자동화 및 무중단 배포 (KMS)**
-  - 릴리스 리드타임 **58% 단축** (`1시간 → 25분`), 배포 실패율 **0% 달성** (`5% → 0%`)
-  - GitLab CI/CD & Docker 기반 빌드·배포 파이프라인 표준화 및 Nginx Staging 환경 구축
-
-- **사내 지식 RAG 맥락 검색 엔진 (SmartQ)**
-  - 질의응답 정확도 **80% 향상** (`60% → 80%`), 답변 대기 시간 **80% 단축** (`5분 → 1분`)
-  - LangChain 기반 사내 지식 RAG API 구축으로 상담팀 주당 12시간 업무 리소스 절감
-
-- **정기 배치 데이터 정합성 보장 (SafeCash)**
-  - 월간 데이터 불일치 이슈 **0건 달성** (`월 3건 → 0건`)
-  - Crontab 배치 자동화 및 수동 DB 수정을 대체하는 운영자 Admin UI/API 재처리 시스템 구축
-
----
-
-## 기술 스택 (Tech Stack)
-
-**Backend & Frameworks**  
-<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/JPA_/_Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-
-**Data Platform & Databases**  
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white"/>
-
-**Data Pipeline & Orchestration**  
-<img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL_COPY-336791?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Crontab_Batch-4EAA25?style=flat-square"/>
-
-**DevOps & Infrastructure**  
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=flat-square&logo=gitlab&logoColor=white"/> <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/> <img src="https://img.shields.io/badge/Linux_/_Ubuntu-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-
-**Realtime Media & AI / Search**  
-<img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white"/> <img src="https://img.shields.io/badge/LiveKit_SFU-000000?style=flat-square&logo=livekit&logoColor=white"/> <img src="https://img.shields.io/badge/coturn_STUN/TURN-005571?style=flat-square"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/> <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white"/>
-
----
-
-## 경력 상세 (Experience)
-
-### 엔셀 (Encell)
-**백엔드 개발자** | `2025.01 ~ 현재` | `Data & Batch Backend`
-
-- **Prism - Airflow 대용량 데이터 처리 자동화**
-  - **스택**: `Python` `Airflow` `PostgreSQL` `FTP`
-  - 약 1,973만 건 처리 시간 **30.6% 단축** (`4,175초 → 2,896초`)
-  - PostgreSQL Range Partition 청크 COPY 적재 및 파이프라이닝으로 메모리 점유 안정화
-  - 업로드 성공 및 DB Commit 이후에만 원본 파일을 삭제하도록 고정하여 **장애 시 무유실 재실행 보장**
-  - `source_file` Unique Constraint와 UPSERT 적재 로직으로 **중복 적재 원천 차단**
-  - DIE 수율·불량 유형 및 반도체 EUV Root Cause 빈도를 일별 요약 테이블에 멱등(Idempotent) 집계
-
-- **DataForge - Spring 검색 / 인증 / 관리 API**
-  - **스택**: `Java` `Spring Boot` `PostgreSQL` `Redis` `Elasticsearch` `JWT`
-  - Elasticsearch 클러스터 장애 시 서비스 중단 없는 **무중단 DB Fallback 검색 자동 전환** (동일 응답 포맷 유지)
-  - Refresh Token 저장·검증·회전·삭제를 **Redis TTL** 기준으로 단일화하여 세션 정합성 확보
-  - 운영자가 직접 복구·조회할 수 있는 **Admin 재처리 API** 구축으로 수동 DB 개입 최소화
-
-- **SMIP - 공통 예외 처리 계층 구축 및 회귀 테스트**
-  - **스택**: `Java` `Spring Boot` `Vue.js` `JUnit5` `Mockito`
-  - 공통 예외 처리 계층(Global Exception Handler) 도입으로 표준 오류 응답 포맷 일원화
-  - 운영 장애 케이스를 JUnit5/Mockito 회귀 테스트로 코드화하여 **장애 분석 리드타임 70% 단축** (`40분 → 12분`), 동일 오류 재발률 30% 감소
-
----
-
-### (주) 헥토 (Hecto)
-**AI개발팀 백엔드 개발자** | `2023.10 ~ 2024.07` | `Backend & CI/CD`
-
-- **KMS - CI/CD 배포 자동화**
-  - **스택**: `Java` `Spring Boot` `GitLab CI/CD` `Docker` `Nginx`
-  - GitLab CI/CD와 Docker 기반 빌드·배포 파이프라인 표준화로 **릴리스 리드타임 58% 단축** (`1시간 → 25분`), **배포 실패율 0% 달성** (`5% → 0%`)
-  - Nginx Staging 환경 구축으로 배포 전 사전 검증 체계 확립
-
-- **SmartQ - 사내 지식 RAG 검색 API**
-  - **스택**: `Java` `Spring Boot` `OpenAI API` `LangChain` `FastAPI`
-  - 키워드 단순 매칭 한계를 해결하기 위해 LangChain 기반 사내 지식 RAG API 구축
-  - **질의응답 정확도 80% 향상** (`60% → 80%`), **답변 대기 시간 80% 단축** (`5분 → 1분`, 상담팀 주당 12시간 절감)
-
----
-
-### (주) 헥토이노베이션 (Hecto Innovation)
-**마이데이터팀 사원** | `2022.08 ~ 2023.10` | `Batch & Data`
-
-- **SafeCash - 정기 배치 및 Admin 재처리 API**
-  - **스택**: `Java` `Spring Boot` `MyBatis` `MySQL` `Crontab`
-  - Crontab 기반 정기 배치 자동화 및 실행 이력/로그 추적 시스템 구축
-  - 개발자 수동 DB 쿼리 수정을 대체하는 운영자 Admin UI/API 재처리 시스템 구축으로 **데이터 정합성 이슈 0건 달성** (`월 3건 → 0건`)
-
----
-
-## 대표 프로젝트 (Featured Project)
-
-### VoiceLink - 실시간 음성 매칭·통화 서비스 ([voice-link.co.kr](https://voice-link.co.kr))
-> 고동시성 분산 락, 이벤트 무결성, 실시간 미디어 인프라를 1인 전담 설계·개발·배포·운영한 프로덕션 프로젝트
-
-- **기술 스택**: `Java` `Spring Boot` `Redis` `Lua Script` `DB Outbox` `Pub/Sub` `LiveKit SFU` `Docker` `Nginx` `WebRTC`
-- **원자적 선점 (Atomic Claim)**: Redis ZSET 대기열, Presence TTL, **Redis Lua Script**로 매칭 취소 직후 stale 결과 및 중복 선점 원천 방지
-- **Cancel Marker 검증**: 재매칭 직후 이전 결과가 반환되는 레이스 컨디션 차단 및 stale 결과 즉시 폐기
-- **이벤트 무결성**: DB Outbox 패턴과 `FOR UPDATE SKIP LOCKED` 적용으로 Redis Pub/Sub 순단 시에도 이벤트 유실 0% 달성
-- **세션 직렬화**: LiveKit Webhook과 `/match/end` 처리를 DB 비관적 락(`PESSIMISTIC_WRITE`)으로 직렬화해 유령 세션 충돌 해결
-- **인프라 1인 구축**: Docker, Nginx 리버스 프록시/stream SNI, SSL 자동 갱신, coturn TURN 포트포워딩 환경 구축
-
----
-
-## 기술 블로그 대표 포스팅 ([so-dak.com](https://so-dak.com))
-
-- [WebRTC SFU와 STUN/TURN 서버 1인 구축 및 트래픽 분산 최적화기](https://so-dak.com)
-- [Redis Lua Script를 활용한 분산 환경 원자적 티켓팅/매칭 동시성 제어](https://so-dak.com)
-- [DB Outbox 패턴과 FOR UPDATE SKIP LOCKED로 분산 이벤트 유실 0% 달성하기](https://so-dak.com)
-- [대용량 데이터 스트리밍과 PostgreSQL COPY 파이프라인 튜닝 실무](https://so-dak.com)
-
----
-
-## Education & Awards
-
-- **포스코 (POSTECH) AI / Big Data 아카데미** (2019.04 ~ 2019.06) — 최우수조 수상
-- **공공빅데이터 교육** (2020.08 ~ 2020.09) — 우수상 수상
-- **동명대학교 로봇시스템공학과** (2015.03 ~ 2019.03) — 학점 3.72 / 4.5, 도립진자 제어 시스템 설계 논문
-- **대한적십자 헌혈은장** (120회 이상 헌혈)
-
----
-
-## 링크 모음
-
-| 서비스 / 링크 | 설명 | URL |
+| 프로젝트 | 개선 내용 | 기록된 결과 |
 | :--- | :--- | :--- |
-| **VoiceLink** | 실시간 음성 매칭 서비스 (실서비스 운영) | [voice-link.co.kr](https://voice-link.co.kr) |
-| **So-Dak 블로그** | 백엔드 & 인프라 실무 트러블슈팅 기술 블로그 | [so-dak.com](https://so-dak.com) |
-| **GitHub** | 전체 소스코드 및 활동 저장소 | [github.com/junho0831](https://github.com/junho0831) |
+| **Prism** | PostgreSQL 청크 조회·파싱과 파티션 COPY 적재 중첩 실행 | 약 **1,973만 건** RAW 처리 시간 **4,175초 → 2,896초 (30.6% 단축)** |
+| **SMIP** | 공통 예외·검증 응답 표준화, JUnit5/Mockito 회귀 테스트 | 장애 분석 **40분 → 12분**, 동일 오류 재발률 **30% 감소** |
+| **KMS** | GitLab CI/CD·Docker 기반 빌드·테스트·배포 표준화 | 릴리스 **1시간 → 25분**, 배포 실패 비율 **5% → 0%** |
+| **SmartQ** | LangChain 기반 사내 문서 RAG 검색 API | 응답 정확도 **60% → 80%**, 답변 대기 **5분 → 1분**, 상담팀 **주당 12시간 절감** |
+| **SafeCash** | 정기 배치 자동화 및 운영자 재처리 API | 데이터 정합성 이슈 **월 3건 → 0건** |
 
----
+Prism 성능 수치는 약 1,973만 건 RAW 작업, `chunk_size=30000` 조건의 운영 비교 기록입니다.
 
-<div align="center">
-  <b>데이터 정합성과 운영 복구력을 숫자로 증명하는 엔지니어 박준호입니다.</b>
-</div>
+## 기술 스택
+
+- **Backend**: Java, Python, Spring Boot, JPA, MyBatis, REST API, FastAPI
+- **Data / Batch**: PostgreSQL, MySQL, Airflow, FTP, Server-side Cursor, COPY, Range Partition, Crontab
+- **State / Search**: Redis, Elasticsearch, Lua Script, DB Outbox, RabbitMQ, Redis Pub/Sub
+- **Auth / Testing**: Spring Security, JWT, OAuth2, JUnit5, Mockito
+- **Realtime / Infra**: LiveKit, WebRTC, Docker, Nginx, SSL, DNS
+- **AI / Mobile**: OpenAI API, LangChain, RAG, Flutter, WebView, On-Device OCR
+
+## 경력
+
+### 엔셀 | 프로 · 백엔드 개발자
+`2025.01 ~ 현재`
+
+**Prism — Airflow 데이터 처리 자동화**
+
+- Java FTP 배치를 Python/Airflow로 이관하고, 단일 작업 내부에 다운로드·검증·변환·업로드·DB 저장·원본 정리 흐름을 구성했습니다. ER Dose RAW/EUV 파싱은 별도 DAG로 분리했습니다.
+- FTP 이미지·텍스트 결합 처리에서 업로드 성공과 DB commit 이후 원본을 삭제하도록 순서를 정리했습니다. RUPI 이미지 메타데이터에는 `source_file` unique constraint와 upsert를 적용했습니다.
+- 운영 로그의 필드명 변형·단위·정수 표현을 정규화하고, 개별 필드 실패는 `NULL`로 처리해 전체 행 유실을 방지했습니다.
+- 서버사이드 커서 기반 청크 조회·파싱과 range partition COPY 적재를 겹쳐 실행해 처리 시간을 단축했습니다.
+- DIE 수율·불량 유형과 EUV Root Cause를 일별 집계했습니다. 날짜 범위별 DELETE 후 INSERT로 집계를 교체하며, 두 SQL이 별도로 실행되므로 삽입 실패 시 재시도가 필요합니다.
+
+**DataForge — Spring 검색·인증·관리 API**
+
+- Elasticsearch 비활성·예외 상황에서 DB fallback 검색을 제공하고, ES/DB 응답 형식과 정렬 정책을 통일했습니다.
+- Refresh Token 저장·검증·회전·삭제를 Redis TTL 기준으로 일원화했습니다.
+- 인덱스·unique constraint와 함께 신청·승인·반려·관리자 수정·재색인·시트 동기화 API를 구현했습니다.
+
+**SMIP — 공통 예외 처리 및 회귀 테스트**
+
+- 공통 예외 처리 계층과 validation 응답을 표준화하고, 반복 장애 사례를 JUnit5/Mockito 회귀 테스트로 고정했습니다.
+- Vue.js 화면 상태를 MVVM·공통 스토어 구조로 정리했습니다.
+
+### (주) 헥토 | AI개발팀 선임 · 백엔드 개발자
+`2023.10 ~ 2024.07`
+
+- **KMS**: GitLab CI/CD·Docker로 빌드·테스트·배포를 표준화하고, Nginx·Staging 환경에서 배포 전 API 검증 경로를 분리했습니다.
+- **SmartQ**: OpenAI API·LangChain 기반 문서 맥락 검색 API를 모듈로 분리해 기존 시스템에 적용했습니다.
+
+### (주) 헥토이노베이션 | 마이데이터팀 선임
+`2022.08 ~ 2023.10`
+
+- **SafeCash**: Crontab 정기 배치로 데이터 동기화를 자동화하고 실행 이력·결과 로그를 제공했습니다.
+- Admin UI/API에 조회·수정·재처리를 연결해 운영자가 복구할 수 있는 흐름으로 개선했습니다.
+
+## 개인 프로젝트
+
+### VoiceLink | 실시간 매칭·음성 통화
+`2024 ~ 현재` · 개인 서비스 · [서비스](https://voice-link.co.kr)
+
+`Java` `Spring Boot` `Redis` `Lua` `DB Outbox` `RabbitMQ` `LiveKit` `Docker`
+
+- AI를 구현·디버깅·문서화 보조 도구로 활용해 설계·개발·배포·운영을 1인으로 진행했습니다.
+- Redis ZSET·Presence TTL·Lua Atomic Claim으로 후보 조회·선점을 원자화하고, 매칭 확정 전후 Cancel Marker를 재검증해 취소 후 이전 결과 반환과 중복 선점을 방지했습니다.
+- DB Outbox와 TTL 결과 키로 결과 회수 경로를 확보했습니다. `FOR UPDATE SKIP LOCKED`·lease token으로 선점 및 완료 권한을 제어하고 지수 백오프·최대 재시도를 적용했습니다.
+- RabbitMQ 발행기가 활성화된 경우 우선 발행하고, 실패 시 활성화된 Redis Pub/Sub 발행기로 전환하는 경로를 구현했습니다.
+- DB 종료 상태와 `PESSIMISTIC_WRITE`로 세션 종료를 직렬화하고, Docker·Nginx·SSL·TURN 포트포워딩·DNS를 직접 구성했습니다.
+
+### 쿠폰포켓 (Pocket Portal) | 쿠폰 관리·중고거래 준비 앱
+`2026.08 ~ 현재` · 단독 개발 · `2026.11 Google Play 배포`
+
+[Google Play에서 보기](https://play.google.com/store/apps/details?id=com.pocketportal.pocket_portal)
+
+`Flutter` `Android` `WebView` `On-Device OCR` `로컬 알림`
+
+- 기획·구현부터 스토어 심사·배포까지 단독으로 진행했습니다.
+- 외부 통신 없는 온디바이스 OCR·이미지 로컬 처리, 유효기간 알림, 지도 연동 사용처 검색과 쿠폰 검색·보관·회수 흐름을 구현했습니다.
+- 중고거래 준비에 바코드 마스킹·판매글 초안을 적용하고, WebView 자동 입력이 어려운 경우 복사·붙여넣기 fallback을 제공했습니다.
+- 모바일 화면의 정보 우선순위·빈 상태·사진 접근 권한 안내와 고정 액션 바의 본문 겹침을 개선했습니다.
+
+### Card Draft: Three Factions | 모바일 덱빌딩 카드 RPG
+`2026.11 ~ 현재` · 1인 제작 · `Google Play 배포`
+
+[Google Play에서 보기](https://play.google.com/store/apps/details?id=com.card_draft)
+
+`Android` `Deck Building RPG` `AI-Assisted Development`
+
+- AI 코딩 도구와 반복 프로토타이핑을 활용해 모바일 싱글플레이 덱빌딩 카드 RPG를 제작·출시했습니다.
+- 3대 세력 필살기, 5칸 전장, 상태 이상·시너지 등 턴제 전투 규칙과 데이터 구조를 설계했습니다.
+- Android 16 호환성을 검증하고 오프라인 환경의 모바일 조작 안정성을 점검했습니다.
+
+## 학력 · 교육
+
+- **동명대학교 로봇시스템공학과** (`2015.03 ~ 2019.03`) — 학점 3.72 / 4.5, 졸업 작품: 도립진자 제어 시스템 설계 및 구현
+- **Loopers 백엔드 코스** (`2025.07 ~ 2025.10`) — Spring Boot 대용량 이커머스 플랫폼 설계·구현 과정 수료
+- **비트컴퓨터 · 헥토그룹 Java Full-Stack 채용교육** (`2022.04 ~ 2022.07`) — 640시간
+- **공공빅데이터 교육** (`2020.08 ~ 2020.09`) — 우수상
+- **포스텍 · 포스코 AI / Big Data 교육** (`2019.04 ~ 2019.06`) — 최우수조 선정
+
+## 링크
+
+[기술 블로그](https://so-dak.com) · [VoiceLink](https://voice-link.co.kr) · [쿠폰포켓](https://play.google.com/store/apps/details?id=com.pocketportal.pocket_portal) · [Card Draft](https://play.google.com/store/apps/details?id=com.card_draft) · [GitHub](https://github.com/junho0831)
