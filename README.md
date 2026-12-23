@@ -103,10 +103,10 @@ Prism 성능 수치는 약 1,973만 건 RAW 작업, `chunk_size=30000` 조건의
 
 ## 오픈소스 기여
 
-공개 저장소에 머지된 PR 9건 (2026.12) — Java/Spring 백엔드와 Python 데이터·CLI 품질 개선 중심입니다.
+공개 저장소에 머지된 PR 10건 (2026.12) — Java/Spring 백엔드와 Python 데이터·CLI 품질 개선 중심입니다.
 
 - **sdlc-pro/spring-lens** (Java/Spring) — 트랜잭션 실행 정보 저장 계층의 인터페이스 3종(`TransactionInfoRepository`, `TransactionExecutionInfoListener`, `TransactionInfoIdGenerator`)과 영속화 핸들러(`TransactionExecutionInfoPersistenceHandler`)를 추가한 PR 4건 머지 ([#703](https://github.com/sdlc-pro/spring-lens/pull/703), [#704](https://github.com/sdlc-pro/spring-lens/pull/704), [#705](https://github.com/sdlc-pro/spring-lens/pull/705), [#707](https://github.com/sdlc-pro/spring-lens/pull/707))
-- **Vicente-MD/jev-resilience** (Java/WebFlux) — HTTP 200 응답 안의 성공·거절·점검 상태를 구분하는 의미적 실패 테스트 추가 ([#7](https://github.com/Vicente-MD/jev-resilience/pull/7)), 결제 예제 테스트를 Java 17·21 CI 매트릭스에서 실행하도록 워크플로 보강 ([#47](https://github.com/Vicente-MD/jev-resilience/pull/47))
+- **Vicente-MD/jev-resilience** (Java/WebFlux) — HTTP 200 응답 안의 성공·거절·점검 상태를 구분하는 의미적 실패 테스트 추가 ([#7](https://github.com/Vicente-MD/jev-resilience/pull/7)), 결제 예제 테스트를 Java 17·21 CI 매트릭스에서 실행하도록 워크플로 보강 ([#47](https://github.com/Vicente-MD/jev-resilience/pull/47)), 장애 탐지 휴리스틱 픽스처에서 놓친 장애와 오탐을 비교하는 테스트 추가 ([#57](https://github.com/Vicente-MD/jev-resilience/pull/57))
 - **elkins-lab/synth-pdb** (Python) — f-string 로깅 호출 237곳을 lazy `%` formatting으로 전환하고 Ruff `G004` 규칙 도입 ([#71](https://github.com/elkins-lab/synth-pdb/pull/71))
 - **arviz-devs/arviz-stats** (Python, 데이터 분석) — `fmt="long"` 요약 출력에서 좌표 컬럼이 반올림돼 원본 값이 왜곡되던 문제 수정 ([#639](https://github.com/arviz-devs/arviz-stats/pull/639))
 - **memtomem/memtomem** (Python CLI) — `mm session events` 사용자를 올바른 `mm session list`/`start` 명령으로 안내하도록 CLI 동작 수정 및 분기 테스트 추가 ([#4283](https://github.com/memtomem/memtomem/pull/4283))
